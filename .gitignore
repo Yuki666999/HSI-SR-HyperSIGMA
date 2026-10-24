@@ -1,0 +1,15 @@
+# 权重文件（体积过大，不入库，可单独提供）
+weights/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# 其他
+*.log
+*.npz
+.DS_Store
+Thumbs.db
